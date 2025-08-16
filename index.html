@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,-25&icon_names=search" />
+
+    <title>EchoMi</title>
+</head>
+
+<body>
+    <header class="topu">
+        <div class="icoNa">
+            <img src="image/iconk.jpg">
+            <div class="meson">
+                <h3>EchoMi</h3>
+            </div>
+        </div>
+        <nav class="mennu">
+            <ul class="listi">
+                <li class="hoomi"><a href="index.html"><span class="material-icons">home</span></a></li>
+                <li class="seerc">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                    <form class="search-form">
+                        <input type="text" placeholder="Search for a sound" class="search-input">
+                    </form>
+                </li>
+            </ul>
+        </nav>
+        <div class="icc">
+            <img src="image/perfiK.jpg">
+        </div>
+    </header>
+
+    <div class="paine">
+        <h4>Play</h4>
+        <div class="sungs">
+            <ul>
+                <li data-index="0">
+                    <img src="image/aoii.jpg">
+                    <div class="song-text">
+                        <span class="song-title">aoi, koi, daidaiiro no hi</span>
+                        <span class="song-artist">MFD</span>
+                    </div>
+                </li>
+                <li data-index="1">
+                    <img src="image/smlt.jpg">
+                    <div class="song-text">
+                        <span class="song-title">Smells Like Teen Spirit</span>
+                        <span class="song-artist">Nirvana</span>
+                    </div>
+                </li>
+                <li data-index="2">
+                    <img src="image/nebrm.jpg">
+                    <div class="song-text">
+                        <span class="song-title">MODA</span>
+                        <span class="song-artist">Nebrugg</span>
+                    </div>
+                </li>
+                <li data-index="3">
+                    <img src="image/dpdv.jpg">
+                    <div class="song-text">
+                        <span class="song-title">Depois do Vitrine</span>
+                        <span class="song-artist">Dj Tchouzen</span>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="player-container">
+        <div class="rodan">
+            <div class="fundinn">
+                <img src="image/aoii.jpg" alt="Capa da música" class="cover">
+                <div class="song-info">
+                    <h5 class="song-title">Título da música</h5>
+                    <p class="song-artist">Artista</p>
+
+                    <div class="progg">
+                        <input type="range" id="progressBar" min="0" value="0" step="1">
+                        <span id="currentTime">0:00</span> / <span id="duration">0:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="summ">
+                <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="1">
+            </div>
+
+
+            <audio id="audioPlayer"></audio>
+        </div>
+
+        <div class="esco">
+            <div class="fondd">
+                <button id="prevBtn"><span class="material-icons">skip_previous</span></button>
+                <button id="playPauseBtn"><span class="material-icons">play_arrow</span></button>
+                <button id="nextBtn"><span class="material-icons">skip_next</span></button>
+            </div>
+        </div>
+    </div>
+    <script src="src/script.js"></script>
+</body>
+
+</html>
